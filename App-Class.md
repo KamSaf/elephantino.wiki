@@ -10,6 +10,7 @@ Adding endpoints to Elephantino based app is simple, create an App object and ca
 
         $app->post("/post", fn() => Response::json(['message' => 'Hello']));
 
+URL parameters are defined by inserting ```:``` character before its name, like ```/api/posts/:id```. They can later be retrieved through Request object.
 
 ## Running app
 
