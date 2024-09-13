@@ -8,7 +8,7 @@ This function simply returns URL parameters, marked with ```:``` when defining e
 
 ## Passing Request object to endpoint callable
 
-To access request data add ```Request req``` parameter to the endpoint callback:
+To access request data add ```Request $req``` parameter to the endpoint callback:
 
         ...
 
