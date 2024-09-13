@@ -1,4 +1,9 @@
+## Overview
+
 Elephantino is a micro PHP web framework created just for fun.
+
+
+## Installation
 
 To create application using it first you need to install it in your project:
 
@@ -10,6 +15,7 @@ To create application using it first you need to install it in your project:
 
         composer require kamsaf/elephantino:dev-main
         
+## Application set up
 
 By now you are ready to use it. To start project run script:
 
