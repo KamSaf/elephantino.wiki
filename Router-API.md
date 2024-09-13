@@ -1,4 +1,4 @@
-## Router API
+## Overview
 
 In the wiki Home page and project README.md you can see an example of really simple app using only App and Response classes. While you
 can put all your endpoints into single App class object you would probably want to split them into routers. To do that Elephantino
